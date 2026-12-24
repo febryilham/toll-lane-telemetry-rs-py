@@ -1,5 +1,5 @@
 
-## 🚦 Toll Lane Telemetry & Diagnostics — Developer Guide
+## 🚦 Toll Lane Telemetry & Diagnostics
 
 Dokumentasi teknis untuk `toll-lane-telemetry-rs-py` (fase **Hybrid**: `anyhow`, `tracing-subscriber`, `uuid` aktif; `tokio` & `rusqlite` ditahan pada manifest untuk branch *Full Edge Daemon*).
 
