@@ -1,10 +1,7 @@
----
 
-# 🚦 Toll Lane Telemetry & Diagnostics — Developer Guide
+## 🚦 Toll Lane Telemetry & Diagnostics — Developer Guide
 
 Dokumentasi teknis untuk `toll-lane-telemetry-rs-py` (fase **Hybrid**: `anyhow`, `tracing-subscriber`, `uuid` aktif; `tokio` & `rusqlite` ditahan pada manifest untuk branch *Full Edge Daemon*).
-
----
 
 ## 🧱 Peran Sistem & Status Arsitektur
 
@@ -15,7 +12,6 @@ Dokumentasi teknis untuk `toll-lane-telemetry-rs-py` (fase **Hybrid**: `anyhow`,
    🔮 **Target rencana:** Alat bantu teknisi (*preventive maintenance* & *troubleshooting*) berbasis Streamlit (atau FastAPI + Jinja2) untuk membaca log/SQLite, menghitung uptime per jendela waktu, dan memetakan `error_code` ke `diagnostics/playbook.json`.
   * **Status saat ini:** Streamlit (`app.py`) dengan filter sidebar, kontrol unduh/backup ke `data/backups/`/reset log, *cache* berbasis `mtime_ns`, `@st.fragment(run_every=3)` untuk meredam *glitch live poll*, dan grafik latensi Altair (garis tren + ambang `250 ms` + titik anomali).
 
----
 
 ## 🛣️ Struktur Repositori (Rencana vs Aktual)
 
