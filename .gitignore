@@ -1,0 +1,20 @@
+# Rust build artifacts
+rust-engine/target/
+target/
+
+# Python virtual environment & cache
+py-dashboard/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Log aktif & backup lokal (tetap pertahankan sample_telemetry.jsonl)
+data/backups/
+data/telemetry.jsonl
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

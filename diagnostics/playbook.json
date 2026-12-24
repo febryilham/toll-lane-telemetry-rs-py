@@ -1,0 +1,38 @@
+{
+  "ERR_LOOP2_STUCK": {
+    "title": "Sensor Loop 2 Tertahan (Stuck)",
+    "severity": "HIGH",
+    "device": "loop2",
+    "checks": [
+      "Cek sensitivitas DIP switch pada modul VLD (Vehicle Loop Detector).",
+      "Periksa lilitan kabel loop di aspal lajur keluar apakah ada retak atau terendam air.",
+      "Pastikan tidak ada kendaraan berhenti terlalu lama di atas coil."
+    ]
+  },
+  "ERR_READER_TIMEOUT": {
+    "title": "e-Toll Reader Tidak Merespons",
+    "severity": "MEDIUM",
+    "device": "etoll_reader",
+    "checks": [
+      "Cek kabel LAN/serial dan indikator link pada switch gardu.",
+      "Verifikasi catu daya PoE/adaptor reader."
+    ]
+  },
+  "ERR_NET_TIMEOUT": {
+    "title": "Timeout Koneksi ke Gateway / Server Tol",
+    "severity": "HIGH",
+    "checks": [
+      "Cek kabel patch LAN/SFP di kabinet lajur dan port switch akses.",
+      "Uji ping dan latency ke IP gateway/server pusat dari PC lajur.",
+      "Pastikan firewall atau VLAN trunk tidak memblokir port transaksi."
+    ]
+  },
+  "ERR_NET_CONFIG": {
+    "title": "Konfigurasi Alamat Jaringan Tidak Valid",
+    "severity": "MEDIUM",
+    "checks": [
+      "Periksa format IP:PORT target pengecekan jaringan di konfigurasi lajur.",
+      "Pastikan subnet mask dan gateway sesuai dengan standar gardu."
+    ]
+  }
+}

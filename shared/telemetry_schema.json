@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "event_type": "anomaly",
+  "timestamp": "2026-12-23T05:00:00Z",
+  "lane_id": "LANE-01",
+  "device": "loop2",
+  "state": "Fault",
+  "status": "DOWN",
+  "latency_ms": null,
+  "error_code": "ERR_LOOP2_STUCK",
+  "details": {
+    "stuck_seconds": 45,
+    "threshold_seconds": 30
+  }
+}
