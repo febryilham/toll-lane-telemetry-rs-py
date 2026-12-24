@@ -3,6 +3,8 @@
 
 Dokumentasi teknis untuk `toll-lane-telemetry-rs-py` (fase **Hybrid**: `anyhow`, `tracing-subscriber`, `uuid` aktif; `tokio` & `rusqlite` ditahan pada manifest untuk branch *Full Edge Daemon*).
 
+<img width="1909" height="921" alt="Cuplikan layar 2026-05-11 010401" src="Screenshot 2026-12-24 135907.png" />
+
 ## 🧱 Peran Sistem & Status Arsitektur
 
   * **Core Engine & Simulator Perangkat Keras (`rust-engine/`)**
